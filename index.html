@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library Book Management System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background: #f4f7fc;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      color: #1a73e8;
+    }
+    button {
+      background: #1a73e8;
+      color: white;
+      padding: 10px 15px;
+      margin: 5px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #155ab6;
+    }
+    pre {
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <h1>📚 Library Book Management System</h1>
+
+  <div style="text-align:center;">
+    <button onclick="addBook('The Alchemist', true)">Add Book</button>
+    <button onclick="issueBook('The Alchemist')">Issue Book</button>
+    <button onclick="returnBook('The Alchemist')">Return Book</button>
+    <button onclick="searchBook('The Alchemist')">Search Book</button>
+    <button onclick="removeDamagedBook('The Alchemist')">Remove Book</button>
+    <button onclick="showAvailableBooks()">Show Available</button>
+    <button onclick="showStats()">Show Stats</button>
+  </div>
+
+  <pre id="output"></pre>
+
+  <script src="./p4.js"></script>
+   
+</body>
+</html>
